@@ -20,7 +20,7 @@ spec:
       containers:
         - name: app
           # Ligne modifiée par Jenkins. Le digest nul est remplacé à la première promotion.
-          image: localhost:5001/code212-projets@sha256:0625063aa897bc0de6d38d8fefcdddfb71cd504fb76260025883f68e12d866e1
+          image: localhost:5001/code212-projets@sha256:41ea639a939ccaaa81f69ad7ab080a7583ab4c4408f2896d3d3bfae0ba7b853a
           ports: [{containerPort: 8080}]
           readinessProbe:
             httpGet: {path: /health, port: 8080}
